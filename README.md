@@ -13,4 +13,4 @@ streamlit run app.py
 ```
 Set `ANTHROPIC_API_KEY` to turn on the question box.
 
-All data is synthetic. No real company data is included.
+All data is synthetic.
